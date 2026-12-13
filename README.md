@@ -2,7 +2,7 @@
 
 Proyek analisis data ritel end-to-end menggunakan dataset transaksi **Online Retail II** untuk memetakan tren pendapatan, mengidentifikasi produk serta pasar paling menguntungkan, dan mengelompokkan pelanggan berdasarkan tingkat loyalitas menggunakan metode **RFM (Recency, Frequency, Monetary)**.
 
-🔗 **[Lihat Dashboard Interaktif (Looker Studio)](/content/drive/MyDrive/Analisis Ritel/dashboard/Analisis_Ritel.pdf)**
+🔗 **[Lihat Dashboard Interaktif (Looker Studio)](https://datastudio.google.com/reporting/4402c9e2-f1a7-41a3-a48b-d2fe56818e75)**
 
 ![Preview Dashboard](dashboard/Analisis_Ritel.pdf)
 
