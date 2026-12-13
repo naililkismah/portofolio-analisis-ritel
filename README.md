@@ -4,7 +4,7 @@ Proyek analisis data ritel end-to-end menggunakan dataset transaksi **Online Ret
 
 🔗 **[Lihat Dashboard Interaktif (Looker Studio)](https://datastudio.google.com/reporting/4402c9e2-f1a7-41a3-a48b-d2fe56818e75)**
 
-![Preview Dashboard](dashboard/Analisis_Ritel.pdf)
+![Preview Dashboard](https://datastudio.google.com/reporting/4402c9e2-f1a7-41a3-a48b-d2fe56818e75)
 
 ---
 
